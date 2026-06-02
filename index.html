@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobalPress - Modern News Platform</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <h2>GlobalPress</h2>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Latest News</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Trending</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search articles..." />
+          <i class="fas fa-search"></i>
+        </div>
+
+        <button class="hamburger">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <span class="hero-badge">Featured Story</span>
+
+      <h1>
+        The Future of AI & Technology Is Reshaping The World Faster Than Ever
+      </h1>
+
+      <p>
+        Discover the latest innovations, trends, and insights shaping the global tech ecosystem.
+      </p>
+
+      <a href="post.html" class="btn">
+        Read More
+      </a>
+    </div>
+  </section>
+
+  <!-- BREAKING NEWS -->
+  <section class="ticker-wrapper">
+    <div class="ticker-title">
+      Breaking
+    </div>
+
+    <div class="ticker">
+      <div class="ticker-content">
+        AI startups hit record funding • Global markets rally • Sports finals attract millions • Health innovations rising globally • New smartphone launches dominate tech headlines
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories container">
+    <div class="section-title">
+      <h2>Categories</h2>
+    </div>
+
+    <div class="category-grid">
+
+      <div class="category-card">
+        <i class="fas fa-microchip"></i>
+        <h3>Technology</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Business</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fas fa-landmark"></i>
+        <h3>Politics</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fas fa-football"></i>
+        <h3>Sports</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fas fa-film"></i>
+        <h3>Entertainment</h3>
+      </div>
+
+      <div class="category-card">
+        <i class="fas fa-heartbeat"></i>
+        <h3>Health</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content container">
+
+    <!-- ARTICLES -->
+    <section class="articles-section">
+
+      <div class="section-title">
+        <h2>Featured Articles</h2>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Technology</button>
+        <button class="filter-btn">Business</button>
+        <button class="filter-btn">Sports</button>
+      </div>
+
+      <div class="articles-grid" id="articlesGrid">
+
+      </div>
+
+      <!-- PAGINATION -->
+      <div class="pagination">
+        <button>Prev</button>
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>Next</button>
+      </div>
+
+    </section>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="sidebar-card">
+        <h3>Trending Posts</h3>
+
+        <div class="trending-post">
+          <img src="https://picsum.photos/100/100?1" alt="">
+          <div>
+            <h4>How AI Is Transforming Modern Businesses</h4>
+            <span>5 min read</span>
+          </div>
+        </div>
+
+        <div class="trending-post">
+          <img src="https://picsum.photos/100/100?2" alt="">
+          <div>
+            <h4>Global Sports Events Break Streaming Records</h4>
+            <span>4 min read</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="sidebar-card">
+        <h3>Trending Tags</h3>
+
+        <div class="tags">
+          <span>#AI</span>
+          <span>#Business</span>
+          <span>#Health</span>
+          <span>#Tech</span>
+          <span>#Sports</span>
+        </div>
+      </div>
+
+      <div class="sidebar-card newsletter">
+        <h3>Subscribe</h3>
+
+        <p>Get premium updates directly in your inbox.</p>
+
+        <input type="email" placeholder="Your Email">
+        <button class="btn">Subscribe</button>
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div>
+        <h3>GlobalPress</h3>
+        <p>
+          Premium international news & editorial platform demo.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Latest</a></li>
+          <li><a href="#">Trending</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+
+        <div class="social-icons">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-x-twitter"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin"></i>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 GlobalPress. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

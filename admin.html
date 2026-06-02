@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="css/admin.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <div class="admin-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="logo">
+        <h2>GlobalPress</h2>
+      </div>
+
+      <ul>
+        <li><i class="fas fa-chart-pie"></i> Dashboard</li>
+        <li><i class="fas fa-newspaper"></i> All Posts</li>
+        <li><i class="fas fa-plus"></i> Create Post</li>
+        <li><i class="fas fa-folder"></i> Categories</li>
+        <li><i class="fas fa-comments"></i> Comments</li>
+        <li><i class="fas fa-users"></i> Users</li>
+        <li><i class="fas fa-chart-line"></i> Analytics</li>
+        <li><i class="fas fa-cog"></i> Settings</li>
+        <li><i class="fas fa-sign-out-alt"></i> Logout</li>
+      </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="dashboard">
+
+      <div class="topbar">
+        <h1>Dashboard Overview</h1>
+      </div>
+
+      <!-- STATS -->
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <h3>Total Posts</h3>
+          <h2>245</h2>
+        </div>
+
+        <div class="stat-card">
+          <h3>Total Views</h3>
+          <h2>1.2M</h2>
+        </div>
+
+        <div class="stat-card">
+          <h3>Comments</h3>
+          <h2>18K</h2>
+        </div>
+
+        <div class="stat-card">
+          <h3>Subscribers</h3>
+          <h2>72K</h2>
+        </div>
+
+      </div>
+
+      <!-- TABLE -->
+      <div class="table-container">
+
+        <h2>Recent Posts</h2>
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>AI & Business</td>
+              <td>Technology</td>
+              <td><span class="status published">Published</span></td>
+              <td>
+                <button>Edit</button>
+                <button>Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Global Sports Trends</td>
+              <td>Sports</td>
+              <td><span class="status draft">Draft</span></td>
+              <td>
+                <button>Edit</button>
+                <button>Delete</button>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <!-- CREATE POST -->
+      <div class="create-post">
+
+        <h2>Create Post</h2>
+
+        <form>
+
+          <input type="text" placeholder="Post Title">
+
+          <select>
+            <option>Select Category</option>
+            <option>Technology</option>
+            <option>Business</option>
+          </select>
+
+          <input type="file">
+
+          <textarea rows="6" placeholder="Short Description"></textarea>
+
+          <textarea rows="10" placeholder="Full Content"></textarea>
+
+          <input type="text" placeholder="Tags">
+
+          <button type="submit">
+            Publish Post
+          </button>
+
+        </form>
+
+      </div>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
